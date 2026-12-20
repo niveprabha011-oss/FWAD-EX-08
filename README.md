@@ -46,7 +46,7 @@ PROGRAM:
   </table>
 </div>
 <n class="text-muted small">Sample data for demonstration. Edit the timetable in script.js.</n>
-```
+'''
 OUTPUT:
 <img width="1026" height="392" alt="image" src="https://github.com/user-attachments/assets/e13fe875-0e1b-4934-af55-5d2ff40a2c3c" />
 <img width="1368" height="727" alt="image" src="https://github.com/user-attachments/assets/1c00a972-d94e-41e9-8541-dc68ef3c390f" />
