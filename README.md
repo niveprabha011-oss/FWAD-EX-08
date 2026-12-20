@@ -29,8 +29,8 @@ Add a header/footer displaying copyright information.
 
 Step 8:
 Publish the website on localhost.
-
 PROGRAM:
+
 ```
 <!DOCTYPE html>
 <h1 class="h4 mb-3">Daily Class Timetable</h1>
@@ -45,8 +45,9 @@ PROGRAM:
     <tbody id="rows"></tbody>
   </table>
 </div>
-<n class="text-muted small">Sample data for demonstration. Edit the timetable in script.js.</n>
-'''
+<p class="text-muted small">Sample data for demonstration. Edit the timetable in script.js.</p>
+```
+
 OUTPUT:
 <img width="1035" height="392" alt="image" src="https://github.com/user-attachments/assets/d3b1d999-6683-4a1a-9466-f51b6974ac1d" />
 <img width="1317" height="681" alt="image" src="https://github.com/user-attachments/assets/40ca856a-69b4-489e-8407-6a00f9e5aabf" />
