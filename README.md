@@ -30,9 +30,26 @@ Add a header/footer displaying copyright information.
 Step 8:
 Publish the website on localhost.
 
-PROGRAM :
+PROGRAM:
+```
+<!DOCTYPE html>
+<h1 class="h4 mb-3">Daily Class Timetable</h1>
+<div class="btn-group flex-wrap mb-3" id="days" role="group" aria-label="Choose a day"></div>
 
+<div class="table-responsive">
+  <table class="table table-bordered table-hover align-middle bg-white">
+    <caption id="caption" class="caption-top fw-semibold"></caption>
+    <thead class="table-dark">
+      <tr><th>Period</th><th>Time</th><th>Course Code</th><th>Subject</th><th>Faculty</th><th>Room</th><th>Type</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+<n class="text-muted small">Sample data for demonstration. Edit the timetable in script.js.</n>
+```
 OUTPUT:
+<img width="1026" height="392" alt="image" src="https://github.com/user-attachments/assets/e13fe875-0e1b-4934-af55-5d2ff40a2c3c" />
+<img width="1368" height="727" alt="image" src="https://github.com/user-attachments/assets/1c00a972-d94e-41e9-8541-dc68ef3c390f" />
 
 RESULT:
 A responsive, visually appealing student slot Timetable/Schedule web page using Bootstrap was designed successfully.
