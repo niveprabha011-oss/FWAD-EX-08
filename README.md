@@ -48,8 +48,8 @@ PROGRAM:
 <n class="text-muted small">Sample data for demonstration. Edit the timetable in script.js.</n>
 '''
 OUTPUT:
-<img width="1026" height="392" alt="image" src="https://github.com/user-attachments/assets/e13fe875-0e1b-4934-af55-5d2ff40a2c3c" />
-<img width="1368" height="727" alt="image" src="https://github.com/user-attachments/assets/1c00a972-d94e-41e9-8541-dc68ef3c390f" />
+<img width="1035" height="392" alt="image" src="https://github.com/user-attachments/assets/d3b1d999-6683-4a1a-9466-f51b6974ac1d" />
+<img width="1317" height="681" alt="image" src="https://github.com/user-attachments/assets/40ca856a-69b4-489e-8407-6a00f9e5aabf" />
 
 RESULT:
 A responsive, visually appealing student slot Timetable/Schedule web page using Bootstrap was designed successfully.
